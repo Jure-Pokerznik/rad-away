@@ -1,2 +1,13 @@
-# Auto detect text files and perform LF normalization
+# Normalize text files in Git and enforce LF on key project files
 * text=auto
+
+*.sh text eol=lf
+*.php text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.conf text eol=lf
+*.log text eol=lf
